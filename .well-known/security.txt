@@ -1,0 +1,5 @@
+Contact: mailto:sarossoftware@outlook.com
+Expires: 2027-12-28T00:45:51Z
+Policy: https://sarossoftware.github.io/universe-gizlilik/lisans.html#en
+Canonical: https://sarossoftware.github.io/universe-gizlilik/.well-known/security.txt
+Preferred-Languages: tr, en
